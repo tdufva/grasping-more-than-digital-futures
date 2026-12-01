@@ -76,13 +76,12 @@ Open `src/_data/members.json` and add a new object inside `items`:
   "researchInterests": "Post-digital education, craft, AI, culture",
   "bio": "Short biography in one paragraph.",
   "links": [
-    { "label": "Website", "url": "https://example.org" },
-    { "label": "Email", "url": "mailto:name@example.org" }
+    { "label": "Website", "url": "https://example.org" }
   ]
 }
 ```
 
-Portraits are optional. Put member images in `assets/images/members/`, keep them reasonably small for the web, and include clear alt text.
+Only the name is required. Use the member's own Miro introduction for profile details and public links, or use a replacement bio explicitly supplied for the site. Leave unconfirmed fields blank. Put any member images in `assets/images/members/`, keep them reasonably small for the web, and include clear alt text.
 
 Keep commas between member objects. The final object in the list should not have a trailing comma.
 

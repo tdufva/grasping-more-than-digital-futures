@@ -400,7 +400,7 @@
 
     memberItems().forEach((member, index) => {
       const label = member.name || `Member ${index + 1}`;
-      ["name", "country", "role", "institution", "researchInterests", "bio"].forEach((key) => required(messages, member[key], `${label}: ${key}`));
+      required(messages, member.name, `${label}: name`);
       if (member.image?.src && !member.image?.alt) messages.push(`${label}: image alt text is required when an image source is set.`);
       (member.links || []).forEach((link, linkIndex) => {
         if ((link.label || link.url) && (!link.label || !link.url)) messages.push(`${label}: link ${linkIndex + 1} needs both label and URL.`);
@@ -723,10 +723,17 @@
       const links = (member.links || []).filter((link) => link.label && link.url)
         .map((link) => `<a href="${escapeHtml(link.url)}">${escapeHtml(link.label)}</a>`)
         .join('<span aria-hidden="true">|</span>');
+      const details = [
+        ["Country", member.country],
+        ["Role", member.role],
+        ["Institution", member.institution],
+        ["Research interests", member.researchInterests]
+      ].filter(([, value]) => String(value || "").trim())
+        .map(([label, value]) => `<dt>${label}</dt><dd>${escapeHtml(value)}</dd>`).join("");
       return `<article class="admin-preview-card">
         <h4>${escapeHtml(member.name || "Unnamed member")}</h4>${image}
-        <dl class="profile-list"><dt>Country</dt><dd>${escapeHtml(member.country || "")}</dd><dt>Role</dt><dd>${escapeHtml(member.role || "")}</dd><dt>Institution</dt><dd>${escapeHtml(member.institution || "")}</dd><dt>Research interests</dt><dd>${escapeHtml(member.researchInterests || "")}</dd></dl>
-        <p>${escapeHtml(member.bio || "")}</p>${links ? `<p class="profile-links">${links}</p>` : ""}
+        ${details ? `<dl class="profile-list">${details}</dl>` : ""}
+        ${String(member.bio || "").trim() ? `<p>${escapeHtml(member.bio)}</p>` : ""}${links ? `<p class="profile-links">${links}</p>` : ""}
       </article>`;
     }).join("");
     const remainder = memberItems().length - 3;

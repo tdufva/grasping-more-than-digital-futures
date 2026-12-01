@@ -45,17 +45,29 @@ permalink: members.html
                 <span class="member-portrait-placeholder" role="img" aria-label="Portrait placeholder for {{ member.name }}"></span>
 {% endif %}
             </figure>
+            {%- if member.country or member.role or member.institution or member.researchInterests %}
             <dl class="profile-list">
+              {%- if member.country %}
               <dt>Country</dt>
-              <dd>{{ member.country }}</dd>
+              <dd>{{ member.country | escape }}</dd>
+              {%- endif %}
+              {%- if member.role %}
               <dt>Role</dt>
-              <dd>{{ member.role }}</dd>
+              <dd>{{ member.role | escape }}</dd>
+              {%- endif %}
+              {%- if member.institution %}
               <dt>Institution</dt>
-              <dd>{{ member.institution }}</dd>
+              <dd>{{ member.institution | escape }}</dd>
+              {%- endif %}
+              {%- if member.researchInterests %}
               <dt>Research interests</dt>
-              <dd>{{ member.researchInterests }}</dd>
+              <dd>{{ member.researchInterests | escape }}</dd>
+              {%- endif %}
             </dl>
-            <p>{{ member.bio }}</p>
+            {%- endif %}
+            {%- if member.bio %}
+            <p>{{ member.bio | escape }}</p>
+            {%- endif %}
 {% if member.links and member.links.length %}
               <p class="profile-links">
 {% for link in member.links %}

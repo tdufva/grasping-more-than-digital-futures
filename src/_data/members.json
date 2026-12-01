@@ -4,24 +4,12 @@
   "items": [
     {
       "name": "Tomi Slotte Dufva",
-      "country": "Finland",
-      "role": "Assistant Professor in Arts Education; group coordinator",
-      "institution": "Aalto University, the School of Arts, Design and Architecture, Department of Art and Design",
       "image": {
         "src": "assets/images/members/tomi-slotte-dufva.jpg",
         "alt": "Portrait of Tomi Slotte Dufva wearing translucent glasses",
         "width": 900,
         "height": 1200
-      },
-      "researchInterests": "Post-digital, post-AI art, education and culture; embodied and experiential learning; critical digital literacy; visual culture; philosophies of art, craft, and education",
-      "bio": "Tomi Slotte Dufva coordinates the group and researches art, education, culture, and technology through post-digital and post-AI perspectives, with attention to embodiment, experience, critical literacy, visual culture, and philosophies of art, craft, and education.",
-      "links": [
-        { "label": "Website", "url": "https://www.thispagehassomeissues.com" },
-        { "label": "Aalto Research", "url": "https://research.aalto.fi/en/persons/tomi-slotte-dufva/" },
-        { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=qRegqU0AAAAJ&hl=fi" },
-        { "label": "LinkedIn", "url": "https://www.linkedin.com/in/tomidufva?originalSubdomain=fi" },
-        { "label": "Mastodon", "url": "https://mastodon.nu/@tsdufva" }
-      ]
+      }
     },
     {
       "name": "Iiro Tujula",
@@ -34,22 +22,22 @@
         "width": 900,
         "height": 675
       },
-      "researchInterests": "Art and technology; creative learning; visual technologies; digital making; multidisciplinary art and education",
-      "bio": "Iiro works across artistic practice, design, and education. Alongside doctoral research at Aalto University, he teaches visual arts and craft at Velkua Comprehensive School and explores how technologies participate in creative learning."
+      "researchInterests": "Aesthetic technology education; philosophy of aesthetics; art and craft education; ethical and ecological dimensions of technology",
+      "bio": "Iiro is a multidisciplinary artist, designer, and educator. He is a doctoral researcher at Aalto University and teaches visual arts and craft at Velkua Comprehensive School. His research explores technology as a medium of expression and as something that shapes how people understand and act in the world."
     },
     {
       "name": "Roberto",
       "country": "Italy / Finland",
       "role": "Media artist and technician",
-      "institution": "Academy of Fine Arts, University of the Arts Helsinki",
+      "institution": "Art and Technology Lab, Academy of Fine Arts",
       "image": {
         "src": "assets/images/members/roberto.jpg",
         "alt": "Portrait of Roberto standing beside a textured wall",
         "width": 1200,
         "height": 1600
       },
-      "researchInterests": "Sensors, data and simulation; feedback systems; sonification; experimental electronics; programming and design",
-      "bio": "Roberto is a Helsinki-based media artist working with sensors, data, and simulation to explore the Baltic Sea and other environmental systems. His practice treats technology as an instrument that can shape experience, while remaining attentive to the social and ethical conditions surrounding technological work."
+      "researchInterests": "Sensors, data and simulation; Baltic Sea ecosystems; relations between measurement and experience; interactive electronics",
+      "bio": "Roberto is a Helsinki-based media artist who uses sensors, data, and simulation to explore the Baltic Sea. He compares measurements of the sea and his own body to study physical processes such as pressure, temperature, and rhythm. At the Art and Technology Lab, he teaches and supports students working with interactive electronics."
     },
     {
       "name": "Ingrid Forsler",
@@ -58,17 +46,17 @@
       "institution": "Södertörn University, Sweden",
       "image": {
         "src": "assets/images/members/ingrid-forsler.jpg",
-        "alt": "Portrait of Ingrid Forsler standing outdoors",
+        "alt": "Portrait of Ingrid Forsler",
         "width": 1600,
         "height": 1597
       },
-      "researchInterests": "Postdigital media; digital sociability in education; visual arts teacher education; interactive research methodologies",
-      "bio": "Ingrid is a media and communication researcher with a background in visual arts education. Her work examines current digital sociability in education, teacher education reform, and the histories and futures of interactive research methodologies."
+      "researchInterests": "Postdigitality; digital resistance; education policy; visual methods; academic publishing.",
+      "bio": "Ingrid is a media and communication researcher with a background in visual arts education. Her current work examines the digital backlash in education, education reform in visual arts teacher education, and alternative approaches to academic knowledge production and dissemination."
     },
     {
       "name": "Tiago Martins Pinto",
       "country": "Finland / Portugal",
-      "role": "Doctoral Researcher in Art Education; Workshop Master in ARTS IT",
+      "role": "Doctoral Researcher in Art Education; Workshop Master in ARTS IT Environments",
       "institution": "Aalto University, Finland",
       "image": {
         "src": "assets/images/members/tiago-martins-pinto.jpg",
@@ -93,36 +81,36 @@
         "width": 1066,
         "height": 1600
       },
-      "researchInterests": "Virtual reality and AI in art and crafts education; architectural tasks; screen-based media; interdisciplinary pedagogy",
-      "bio": "Ingri develops pedagogy in design, art, and crafts education in relation to new technologies. Her research includes virtual reality in lower-secondary architectural tasks and the introduction of technologies such as VR and AI into art and crafts education."
+      "researchInterests": "Virtual reality and AI in art and crafts education; architectural tasks; spatial literacy; craft skills",
+      "bio": "Ingri teaches design, art, and crafts education, as well as research methods and research design. Her doctoral research examined virtual reality in lower-secondary architectural tasks. She studies how technologies such as VR and AI enter art and crafts education, and how spatial literacy and craft skills develop."
     },
     {
       "name": "DanTommi",
       "country": "Finland / Sweden",
-      "role": "Artist, art educator and artistic researcher",
-      "institution": "Finland / Sweden",
+      "role": "Senior Lecturer in Art Education; artist and artistic researcher",
+      "institution": "HDK-Valand, Gothenburg",
       "image": {
         "src": "assets/images/members/dantommi.jpg",
         "alt": "Digitally fragmented portrait of DanTommi",
         "width": 1254,
         "height": 1254
       },
-      "researchInterests": "Physical, digital and virtual spaces; sculpture; photography; photogrammetry; 3D scanning; public clouds; visual environments",
-      "bio": "DanTommi's practice moves between physical, digital, and virtual spaces. Working with sculpture, photography, photogrammetry, 3D scanning, public clouds, and virtual environments, DanTommi explores how spaces become digital and how digital forms return to physical space."
+      "researchInterests": "Physical, digital and virtual spaces; sculpture; photography; photogrammetry; 3D scanning; point clouds; writing in artistic research",
+      "bio": "DanTommi's practice moves between physical, digital, and virtual spaces. Working with sculpture, photography, photogrammetry, 3D scanning, and point clouds, DanTommi explores how physical spaces become digital and how digital forms return to physical space. Writing develops alongside making as part of the research."
     },
     {
       "name": "Hanna",
       "country": "Switzerland",
-      "role": "Doctoral Researcher and Lecturer",
-      "institution": "Lucerne University of Applied Sciences and Arts (HSLU), Switzerland",
+      "role": "Doctoral Candidate",
+      "institution": "HSLU; ZHdK / ABK Stuttgart",
       "image": {
         "src": "assets/images/members/hanna.jpg",
         "alt": "Portrait of Hanna making a hand gesture",
         "width": 642,
         "height": 476
       },
-      "researchInterests": "Creative coding; art and media education; web cultures; software studies; computer aesthetics; postdigital subjectivation",
-      "bio": "Hanna teaches across hybrid bachelor modules in design, film, and art. Her doctoral work reconstructs creative coding from an art and media education perspective, asking how practitioners navigate its heterogeneous positions, assumptions, and unresolved questions."
+      "researchInterests": "Creative coding as a community of practice; interdisciplinary education; postdigital art education",
+      "bio": "Hanna teaches in interdisciplinary bachelor's modules in design, film, and art at HSLU. Her doctoral research asks how creative coding as a community of practice and research in postdigital art education might speak to each other, particularly in German-speaking contexts."
     },
     {
       "name": "Kasperi Mäki-Reinikka",
@@ -166,13 +154,13 @@
         "width": 1200,
         "height": 1600
       },
-      "researchInterests": "Literacies; media and data literacy; education policy; digital technologies in learning; ecological and social dimensions of educational technology",
-      "bio": "Lauri works with media literacy, data literacy, and education research across national and European contexts. His postdoctoral work considers how literacy concepts are reshaped in the postdigital age, with particular attention to the ecological and social dimensions of educational technology."
+      "researchInterests": "Media literacy; data literacy; multiliteracy; ecological sustainability of education technology",
+      "bio": "Lauri has a background in media literacy and education and completed a PhD on multiliteracy. He works on data literacy in the Education, Texts & Technologies group's MODALITY and PARADOX projects. He is particularly interested in the ecological sustainability of education technology."
     },
     {
       "name": "Hanna Hofverberg",
       "country": "Sweden",
-      "role": "Associate Professor and Senior Lecturer",
+      "role": "Associate Professor",
       "institution": "Malmö University, Department of Natural Science, Mathematics and Society",
       "image": {
         "src": "assets/images/members/hanna-hofverberg.jpg",
@@ -181,10 +169,7 @@
         "height": 900
       },
       "researchInterests": "Sloyd, art, design and technology as sociomaterial practices; aesthetics in environmental and sustainability education; future pedagogies and school architecture",
-      "bio": "Hanna studies how teachers and students make meaning through materials, tools and making, and how aesthetic experience can help learners engage with complex environmental questions. She also explores how visions of future teaching shape school design and what can be learned in those spaces. Her visiting professorship in sloyd pedagogy at Konstfack in Stockholm begins in January 2027.",
-      "links": [
-        { "label": "Malmö University profile", "url": "https://mau.se/en/persons/hanna.hofverberg/" }
-      ]
+      "bio": "Hanna studies how teachers and students make meaning in sloyd, art, design, and technology, and how aesthetic experience can help people approach complex questions in environmental and sustainability education. She also explores how visions of the future shape the design and governance of school learning environments. Her visiting professorship in sloyd pedagogy at Konstfack in Stockholm begins in January 2027."
     }
   ]
 }
