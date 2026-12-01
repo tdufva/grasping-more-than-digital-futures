@@ -2,28 +2,18 @@
 layout: layouts/base.njk
 pageTitle: Research
 current: research
-description: "Research themes for Grasping More-than-Digital Futures: post-digital education, post-AI education, sustainable computing, craft, sloyd, embodiment, feminist data sciences, and critical technology studies."
+resourcesOnResearchPage: true
+description: Research resources and themes from Grasping More-than-Digital Futures, including shared readings, projects, and links.
 permalink: research.html
 ---
 <main id="main" class="page-shell">
-  <section class="window page-intro">
-    <div class="title-bar">
-      <span class="window-box" aria-hidden="true"></span>
-      <h1 class="title-text">Research</h1>
-      <span class="window-lines" aria-hidden="true"></span>
-    </div>
-    <div class="window-body">
-      <p class="lead">Our research themes are provisional, porous, and intentionally interdisciplinary. They name shared concerns rather than fixed boundaries.</p>
-      <div class="button-row">
-        <a class="classic-button" href="research-resources.html">Browse Research Resources</a>
-      </div>
-    </div>
-  </section>
+  {%- include "research-resources.njk" %}
 
   <section aria-labelledby="themes-title">
     <div class="section-heading">
       <p class="system-note">Theme windows</p>
       <h2 id="themes-title">Research Themes</h2>
+      <p>Our research themes are provisional, porous, and intentionally interdisciplinary. They name shared concerns rather than fixed boundaries.</p>
     </div>
     <div class="theme-grid">
       {# Edit research themes in src/_data/researchThemes.json. #}

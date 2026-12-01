@@ -1,0 +1,56 @@
+{%- set categoryHeading = "h3" if resourcesOnResearchPage else "h2" %}
+{%- set itemHeading = "h4" if resourcesOnResearchPage else "h3" %}
+<div class="resource-group" id="research-resources">
+  <section class="window page-intro">
+    <div class="title-bar">
+      <span class="window-box" aria-hidden="true"></span>
+      <h1 class="title-text">{{ "Research" if resourcesOnResearchPage else "Research Resources" }}</h1>
+      <span class="window-lines" aria-hidden="true"></span>
+    </div>
+    <div class="window-body">
+      {%- if resourcesOnResearchPage %}
+        <h2 class="resource-heading">Research Resources</h2>
+      {%- endif %}
+      <p class="lead">Readings, projects, and other public resources shared on the collective's Miro board.</p>
+      <nav aria-label="On this page">
+        <ul class="resource-index" role="list">
+          {%- for section in researchResources %}
+            <li><a class="text-link" href="#{{ section.id | escape }}">{{ section.title | escape }}</a></li>
+          {%- endfor %}
+          {%- if resourcesOnResearchPage %}
+            <li><a class="text-link" href="#themes-title">Research Themes</a></li>
+          {%- endif %}
+        </ul>
+      </nav>
+    </div>
+  </section>
+
+  {#- Edit resource sections and links in src/_data/researchResources.json. #}
+  {%- for section in researchResources %}
+    <section class="window resource-section" id="{{ section.id | escape }}" aria-labelledby="{{ section.id | escape }}-title">
+      <div class="title-bar">
+        <span class="window-box" aria-hidden="true"></span>
+        <{{ categoryHeading }} class="title-text" id="{{ section.id | escape }}-title">{{ section.title | escape }}</{{ categoryHeading }}>
+        <span class="window-lines" aria-hidden="true"></span>
+      </div>
+      <div class="window-body">
+        <ul class="resource-list" role="list">
+          {%- for item in section.items %}
+            <li>
+              <{{ itemHeading }} class="resource-title">{% if item.url %}<a class="text-link" href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</{{ itemHeading }}>
+              {%- if item.meta %}<p class="item-meta">{{ item.meta | escape }}</p>{% endif %}
+              {%- if item.description %}<p>{{ item.description | escape }}</p>{% endif %}
+              {%- if item.links %}
+                <ul class="resource-links" role="list">
+                  {%- for link in item.links %}
+                    <li><a class="text-link" href="{{ link.url | escape }}">{{ link.label | escape }}</a></li>
+                  {%- endfor %}
+                </ul>
+              {%- endif %}
+            </li>
+          {%- endfor %}
+        </ul>
+      </div>
+    </section>
+  {%- endfor %}
+</div>

@@ -843,12 +843,25 @@ button.classic-button:disabled {
   text-decoration-thickness: 2px;
 }
 
-.resources-shell {
+.resources-shell,
+.resource-group {
   width: min(100%, 940px);
   overflow-wrap: anywhere;
 }
 
-.resource-section {
+.resource-group {
+  display: grid;
+  gap: 26px;
+  margin-inline: auto;
+}
+
+.resource-heading {
+  margin: 0 0 8px;
+  font-size: 1.4rem;
+}
+
+.resource-section,
+#themes-title {
   scroll-margin-top: 7rem;
 }
 
@@ -881,7 +894,7 @@ button.classic-button:disabled {
   border-top: 1px solid var(--surface-dark);
 }
 
-.resource-list h3 {
+.resource-title {
   margin: 0 0 4px;
   font-size: 1rem;
 }
