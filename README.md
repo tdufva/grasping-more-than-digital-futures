@@ -13,6 +13,7 @@ src/
     members.json
     news.json
     researchThemes.json
+    researchResources.json
     contact.json
     companion.json
   _includes/
@@ -21,6 +22,7 @@ src/
   members.njk
   news.njk
   research.njk
+  research-resources.njk
   contact.njk
   admin.njk
 assets/
@@ -81,6 +83,7 @@ Most content lives in JSON files under `src/_data/`:
 - Member profiles: `src/_data/members.json`
 - News and events: `src/_data/news.json`
 - Research themes: `src/_data/researchThemes.json`
+- Research resources: `src/_data/researchResources.json`. Add entries to an existing section with a title, optional metadata and description, and a public HTTPS link. Use `links` for entries with several destinations.
 - Contact text and protected email labels: `src/_data/contact.json`
 - Pixel companion prompts: `src/_data/companion.json`
 

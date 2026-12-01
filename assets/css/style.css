@@ -843,6 +843,53 @@ button.classic-button:disabled {
   text-decoration-thickness: 2px;
 }
 
+.resources-shell {
+  width: min(100%, 940px);
+  overflow-wrap: anywhere;
+}
+
+.resource-section {
+  scroll-margin-top: 7rem;
+}
+
+.resource-index,
+.resource-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.resource-index {
+  margin: 20px 0 0;
+}
+
+.resource-links {
+  margin: 6px 0 0;
+}
+
+.resource-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resource-list > li + li {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--surface-dark);
+}
+
+.resource-list h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.resource-list p {
+  margin: 4px 0 0;
+}
+
 .news-list {
   display: grid;
   gap: 18px;

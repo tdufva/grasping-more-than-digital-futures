@@ -1,0 +1,162 @@
+[
+  {
+    "id": "reading",
+    "title": "Articles, books & journals",
+    "items": [
+      {
+        "title": "The Manifesto for Teaching Online",
+        "meta": "Book · Siân Bayne et al. · MIT Press, 2020",
+        "description": "A model for writing a teaching manifesto together, shared as a starting point for thinking about postdigital art education.",
+        "url": "https://mitpress.mit.edu/9780262539838/the-manifesto-for-teaching-online/"
+      },
+      {
+        "title": "Between the Blabbering Noise of Individuals or the Silent Dialogue of Many: a Collective Response to 'Postdigital Science and Education' (Jandrić et al. 2018)",
+        "meta": "Article · Sonja Arndt et al. · Postdigital Science and Education, 2019",
+        "description": "A collaboratively written response that brings different voices together without asking them to reach consensus.",
+        "url": "https://doi.org/10.1007/s42438-019-00037-y"
+      },
+      {
+        "title": "Knowledge and Writing: Tinkering with the Scholarly Article",
+        "meta": "Open-access article · Petar Jandrić and Ingrid Forsler · Postdigital Science and Education, 2026",
+        "description": "Explores what dialogue, collective writing and artistic approaches can make possible in academic publishing.",
+        "url": "https://doi.org/10.1007/s42438-026-00652-6"
+      },
+      {
+        "title": "Postdigital Science and Education",
+        "meta": "Journal · Springer Nature",
+        "description": "A journal mentioned in the group's discussion of where to share work on postdigital art education, including experimental article forms.",
+        "url": "https://link.springer.com/journal/42438"
+      },
+      {
+        "title": "Postdigital Backlash: Between Reason and Feeling",
+        "meta": "Forthcoming edited volume · Ingrid Forsler, Mia Čarapina and Petar Jandrić · Springer",
+        "description": "An edited collection arising from the Zagreb conference, examining how resistance to digitalisation takes shape in education and everyday life.",
+        "links": [
+          { "label": "Publication funding announcement", "url": "https://ostersjostiftelsen.se/arets-andra-beslut-om-mindre-bidrag/" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "projects",
+    "title": "Projects, tools & research groups",
+    "items": [
+      {
+        "title": "X-Modal",
+        "meta": "Tool · Roberto Fusco",
+        "description": "An open system for routing sensor and environmental data into sound, visuals and other outputs.",
+        "url": "https://x-modal.robertofusco.net/"
+      },
+      {
+        "title": "Humlab",
+        "meta": "Research environment · Umeå University",
+        "description": "An interdisciplinary research environment suggested as a connection for the collective.",
+        "url": "https://www.umu.se/en/humlab/research/"
+      },
+      {
+        "title": "Brains on Art",
+        "meta": "Art collective · Kasperi Mäki-Reinikka",
+        "description": "An interdisciplinary collective working with art and science through interactive installations.",
+        "links": [
+          { "label": "Project background at Aalto University", "url": "https://www.aalto.fi/fi/ihmiset/kasperi-maki-reinikka" }
+        ]
+      },
+      {
+        "title": "Education, Texts and Technologies",
+        "meta": "Research group · University of Jyväskylä",
+        "description": "Two projects mentioned on the board explore school datafication and data literacy (MODALITY), and the ethics of data-driven talent identification in junior sports (PARADOX).",
+        "links": [
+          { "label": "MODALITY project", "url": "https://www.jyu.fi/en/projects/movement-for-data-literacy-modality" },
+          { "label": "PARADOX project", "url": "https://www.jyu.fi/en/projects/resolving-the-ethical-paradoxes-of-data-informed-talent-identification-in-junior-sports-through-data" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "media",
+    "title": "Media & event archives",
+    "items": [
+      {
+        "title": "Kraftwerk: Computer Love",
+        "meta": "Music video link · YouTube",
+        "url": "https://youtu.be/ZtWTUt2RZh0"
+      },
+      {
+        "title": "Postdigital Backlash: Past, Present, Future",
+        "meta": "Conference archive · Zagreb · 22–23 June 2026",
+        "description": "The programme includes links to keynote talks and a policy roundtable on the shift from enthusiasm for digital technologies to scepticism about their effects.",
+        "url": "https://blogg.sh.se/future_classroom/registrations-and-info/"
+      },
+      {
+        "title": "AVARA 2026: Art & Tech <3 Space",
+        "meta": "Event archive · Oulu · 18–20 November 2026",
+        "description": "An arts and technology gathering mentioned on the board as a possible shared reference point for discussion.",
+        "url": "https://oamk.fi/en/productions/avara-2026/"
+      }
+    ]
+  },
+  {
+    "id": "opportunities",
+    "title": "Calls & funding",
+    "items": [
+      {
+        "title": "Postdigital Forwardlash: Call for Book Chapters (PDF)",
+        "meta": "Archived call · Ingrid Forsler, Mia Čarapina and Petar Jandrić",
+        "description": "A call for work that takes critique of digital technologies as a starting point for imagining alternatives. The abstract deadline was 1 October 2026 and the call is kept here for reference.",
+        "url": "https://petarjandric.com/images/pdf/Call_for_Chapters_Postdigital_Forwardlash.pdf"
+      },
+      {
+        "title": "COST: What do we fund?",
+        "meta": "European research networking",
+        "description": "An overview of COST Actions, shared in the discussion about possible funding for cross-country collaboration.",
+        "url": "https://www.cost.eu/what-do-we-fund/"
+      }
+    ]
+  },
+  {
+    "id": "member-links",
+    "title": "Public links shared by members",
+    "items": [
+      {
+        "title": "Ingrid Forsler",
+        "links": [
+          { "label": "Södertörn University profile", "url": "https://www.sh.se/english/sodertorn-university/contact/researchers/ingrid-forsler" },
+          { "label": "Ingrid Forsler on Google Scholar", "url": "https://scholar.google.com/citations?user=D7zgSVIAAAAJ" }
+        ]
+      },
+      {
+        "title": "Tiago Martins Pinto",
+        "links": [
+          { "label": "Tiago Martins Pinto's website", "url": "https://www.tiagomartinspinto.com/" }
+        ]
+      },
+      {
+        "title": "Ingri Strand",
+        "links": [
+          { "label": "OsloMet profile", "url": "https://www.oslomet.no/en/about/employee/ingstr/" },
+          { "label": "Ingri Strand on Google Scholar", "url": "https://scholar.google.com/citations?user=HRjelRUAAAAJ" },
+          { "label": "Ingri Strand on ResearchGate", "url": "https://www.researchgate.net/profile/Ingri-Strand" }
+        ]
+      },
+      {
+        "title": "Hanna Züllig",
+        "links": [
+          { "label": "Hanna Züllig's website", "url": "https://hannazuellig.ch/" },
+          { "label": "Hanna Züllig on GitHub", "url": "https://github.com/hzuellig" }
+        ]
+      },
+      {
+        "title": "Kasperi Mäki-Reinikka",
+        "links": [
+          { "label": "Kasperi Mäki-Reinikka on ResearchGate", "url": "https://www.researchgate.net/profile/Kasperi-Maeki-Reinikka" }
+        ]
+      },
+      {
+        "title": "Lauri Palsa",
+        "links": [
+          { "label": "Lauri Palsa on Mastodon", "url": "https://federate.social/@LauriPalsa" }
+        ]
+      }
+    ]
+  }
+]
