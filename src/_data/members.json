@@ -182,6 +182,16 @@
       },
       "researchInterests": "Sloyd, art, design and technology as sociomaterial practices; aesthetics in environmental and sustainability education; future pedagogies and school architecture",
       "bio": "Hanna studies how teachers and students make meaning in sloyd, art, design, and technology, and how aesthetic experience can help people approach complex questions in environmental and sustainability education. She also explores how visions of the future shape the design and governance of school learning environments. Her visiting professorship in sloyd pedagogy at Konstfack in Stockholm begins in January 2027."
+    },
+    {
+      "name": "Mikaela Karimi",
+      "role": "Doctoral researcher in craft science",
+      "institution": "Åbo Akademi University and Konstfack, Stockholm",
+      "researchInterests": "Craft; art; digital tools; pedagogy; didactics; post-digitality; sociomateriality",
+      "bio": "Mikaela studies how digital technologies shape teaching and learning in school craft (slöjd). Her doctoral project, Crafting Through the Digital: A Sociomaterial Perspective on Craft Teachers' Engagement with Digital Tools, examines how teachers use digital tools to design and make things, and how those tools interact with traditional materials, embodied knowledge, and established craft practices. She traces the relationships between teachers, students, technologies, materials, and the classroom to ask what it means to teach, learn, and make in a postdigital society.",
+      "links": [
+        { "label": "Framtidens Slöjd", "url": "https://www.framtidensslojd.se/" }
+      ]
     }
   ]
 }
